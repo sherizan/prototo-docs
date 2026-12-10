@@ -37,6 +37,18 @@ It reads the file, finds the issue, and rewrites it, without you seeing the unde
 
 Prototo checks Xcode and the iOS Simulator when it starts. If something is missing, it shows the step to fix it. If everything is installed and the preview still doesn't appear, choose **View › Restart Preview**.
 
+## A website won't start, publish or open on my phone
+
+| What you see | What to do |
+|---|---|
+| Your web project didn't start | Ask your agent to run it and fix what it finds, then click **Try again** in the preview pane |
+| This project isn't set up to publish yet | Ask your agent: `turn on static export`, then click **Publish** again |
+| Your web project didn't build | Ask your agent to run the build and fix what it finds, then click **Publish** again |
+| This prototype is too big to publish | Remove or shrink large images and videos. The limit is 50 MB and 2,000 files |
+| The page won't open on your phone | Put your phone and Mac on the same Wi-Fi, or use your phone's hotspot. See [Preview on your phone](/web/preview-on-your-phone) |
+
+More in [Design a website](/web/design-a-website) and [Publish a website](/web/publish).
+
 ## My agent isn't reading my design system
 
 AGENTS.md and DESIGN.md must be at the root of your project folder, not inside a subfolder. Prototo starts your agent in the project folder for you, so it picks them up automatically.

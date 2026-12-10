@@ -1,0 +1,25 @@
+---
+title: "Websites and iPhone prototypes"
+description: "What works differently when you design a website, and what isn't there yet."
+---
+
+Designing a website in Prototo feels the same as designing an iPhone prototype: your agent on the left, a live preview on the right, Flow, Preview and Publish up top. A few things work differently.
+
+## What's different
+
+| | iPhone prototype | Website |
+|---|---|---|
+| Live preview | An iPhone on your Mac | A real browser pane at phone, tablet and desktop widths |
+| Needs Xcode | Yes | No |
+| Point at an element | The accessibility overlay under the iPhone | **Point at something** above the page |
+| Preview on your phone | Scan with the Prototo app | Scan with the phone's camera. It opens in the browser |
+| Published link opens in | The free Prototo app on iPhone | Any browser, on a laptop or a phone |
+| Record | Yes | Not available |
+
+## Not there yet
+
+- **Record.** There is no Record for websites, so Studio clips are for iPhone prototypes only.
+- **Pages with a changing part in their address**, such as a product page that takes an id. They appear in Flow, but Export flow doesn't take a picture of them.
+- **Other kinds of web project.** Prototo opens Next.js projects and Vite projects that use React. Astro, SvelteKit and Vue aren't supported yet.
+- **Point at something on older setups.** It is tested on Next.js and Vite projects using React 19. Projects on React 18, and Next.js projects that run in webpack mode, haven't been tested yet. If the tag shows only a label there, your agent can still find the element by its text.
+- **Anything that needs a server** in a published link. See [what gets published](/web/publish#what-gets-published).
