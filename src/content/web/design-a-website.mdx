@@ -1,0 +1,105 @@
+---
+title: "Design a website"
+description: "Start a website or open one you already have. It runs in a real browser pane beside your agent."
+---
+
+Prototo designs websites too. Your coding agent sits on the left, and your site runs live in a real browser pane on the right. Describe a change, or point at something on the page, and watch it update.
+
+Everything on this page happens in Prototo Desktop. New to the app? Start with [Prototo Desktop](/getting-started/prototo-desktop).
+
+## What you need
+
+- **Prototo Desktop** on a Mac with Apple silicon. [Download Prototo for Mac](https://prototo.app/download).
+- **Node.js**, version 22 or newer. Free from [nodejs.org](https://nodejs.org/en/download).
+- **A coding agent**: Claude Code or Codex.
+
+Websites don't need Xcode. If the setup screen lists Xcode as missing and websites are all you plan to make, click **I only make websites** and Prototo skips the Xcode checks. You can install Xcode later if you want to make iPhone prototypes as well.
+
+## Two ways to start
+
+### Start a new website
+
+Click **New project**, choose **Website**, and give it a name. Prototo sets up a starter site with three sample pages and a set of ready-made building blocks (buttons, cards, inputs), then opens it.
+
+Under the hood the starter is a Next.js project with Tailwind, which is handy to know when you hand it to an engineer. You don't need to know either one to design with it.
+
+### Open a website you already have
+
+Click **Open project…** and pick the folder of an existing Next.js project, or a Vite project that uses React. Prototo runs it the way the project already runs and shows it in the preview pane.
+
+Prototo adds nothing to the top level of your project. The few files it needs live in a hidden `.prototo` folder that keeps itself out of git, so your teammates never see them in a commit.
+
+<Note>
+Other kinds of web project, such as Astro, SvelteKit and Vue, aren't supported yet.
+</Note>
+
+## The preview pane
+
+The pane on the right is a real browser showing your site. Edits appear live as your agent makes them.
+
+Above the page you'll find:
+
+- **Phone**, **Tablet** and **Desktop**. Switch the preview between 390, 820 and 1440 pixels wide to check your layout at each size.
+- **Reload.** Loads the page again.
+- **Point at something.** Described next.
+
+## Point at something
+
+Sometimes the fastest way to describe an element is to click it.
+
+1. Click **Point at something** above the preview.
+2. Click the element you want to change. A tag naming it lands at your agent's prompt:
+
+```
+> [See plans link · app/page.tsx:22] ▌
+```
+
+3. Type what you want, then press Enter:
+
+```
+> [See plans link · app/page.tsx:22] make it a filled button
+```
+
+The tag tells your agent what you clicked and where it lives in the code, so you only type the change. Changed your mind? Press **Esc** to cancel.
+
+Sometimes Prototo can't find where an element lives. The tag then carries just the label, like `[See plans link]`, and your agent finds the element by its text.
+
+## Describe a change
+
+You can always just type. Ask for a page, a section, or a fix:
+
+```
+add a pricing page with three plans and a comparison table
+```
+
+```
+the header feels cramped on phone width, give it more room
+```
+
+## See every page in Flow
+
+Click **Flow** to see every page of your site and the links between them. Click a page card and the preview goes to that page, with its file mentioned at your prompt, ready for the next change.
+
+Flow draws the arrows by reading your project's links. If two pages are linked but no arrow shows, ask your agent:
+
+```
+link these pages with a normal link, with the path written out
+```
+
+**Export flow** shares all your pages as one link that anyone can open in a browser. It needs at least 3 pages, and the page pictures are taken at desktop width.
+
+## Design help built in
+
+Your agent is given Prototo's web design guidance automatically, every time it starts. It covers responsive layout, type, color tokens, accessibility and motion. Your project's own design and your team's instruction files come first, and Prototo never edits those files.
+
+The four shared design profiles (Warm, Utility, Editorial and Expressive) are available for websites as color and corner radius tokens. They are the same four that iPhone prototypes use, so a website and an iPhone prototype can share one look. Ask your agent:
+
+```
+apply the Warm profile
+```
+
+## Next
+
+- [Preview on your phone](/web/preview-on-your-phone) while you build.
+- [Publish a website](/web/publish) to get a link that opens in any browser.
+- [Websites and iPhone prototypes](/web/differences): what works differently, and what isn't there yet.
